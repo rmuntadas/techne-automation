@@ -1,4 +1,5 @@
 import { useLanguage } from '../context/LanguageContext'
+import { img } from '../lib/asset'
 
 const icons = [
   // industry expertise
@@ -13,6 +14,13 @@ export default function WhyChooseUs() {
   const { t } = useLanguage()
   return (
     <section className="relative overflow-hidden bg-ink py-20 text-white sm:py-24">
+      {/* full-bleed photo (restored from the original site) behind a dark overlay */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${img('why-choose-us.jpg')})` }}
+      />
+      <div className="pointer-events-none absolute inset-0 bg-ink/80" />
+
       <div className="pointer-events-none absolute -right-24 top-0 h-80 w-80 rounded-full bg-brand/20 blur-3xl" />
       <div className="container-x relative">
         <div className="mx-auto mb-12 max-w-2xl text-center">

@@ -1,4 +1,5 @@
 import { useLanguage } from '../context/LanguageContext'
+import { img } from '../lib/asset'
 
 function MailIcon() {
   return (
@@ -28,7 +29,14 @@ export default function Contact() {
   const { t } = useLanguage()
   const c = t.contact
   return (
-    <section id="contact" className="relative overflow-hidden bg-gradient-to-br from-brand to-brand-dark py-20 text-white sm:py-24">
+    <section id="contact" className="relative overflow-hidden bg-ink py-20 text-white sm:py-24">
+      {/* full-bleed photo (restored from the original site) */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${img('cta-bg.jpg')})` }}
+      />
+      {/* brand-tinted overlay keeps the photo visible while preserving brand color */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-brand/90 to-brand-dark/90" />
       <div className="pointer-events-none absolute inset-0 opacity-10" style={{ backgroundImage: 'radial-gradient(#fff 1px, transparent 1px)', backgroundSize: '24px 24px' }} />
       <div className="container-x relative grid gap-12 lg:grid-cols-2 lg:items-center">
         <div>

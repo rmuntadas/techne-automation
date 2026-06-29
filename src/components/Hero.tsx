@@ -5,6 +5,14 @@ export default function Hero() {
   const { t } = useLanguage()
   return (
     <section id="home" className="relative overflow-hidden bg-ink text-white">
+      {/* full-bleed header photo (restored from the original site) */}
+      <div
+        className="pointer-events-none absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${img('hero-bg.jpg')})` }}
+      />
+      {/* dark overlay so the headline and product image stay readable over the photo */}
+      <div className="pointer-events-none absolute inset-0 bg-ink/75" />
+
       {/* decorative gradient field */}
       <div className="pointer-events-none absolute inset-0">
         <div className="absolute -right-32 -top-32 h-96 w-96 rounded-full bg-brand/30 blur-3xl" />
