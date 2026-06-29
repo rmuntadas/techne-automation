@@ -1,0 +1,248 @@
+{
+  "nav": {
+    "home": "Home",
+    "expertise": "Our Expertise",
+    "industries": "Industries",
+    "services": "Services",
+    "about": "About",
+    "contact": "Contact Us"
+  },
+  "hero": {
+    "eyebrow": "Industrial Automation & Control Systems",
+    "title": "Do You Need Expert Automation and Control Systems for Your Facility?",
+    "body": "Managing outdated systems can hinder productivity and increase operational risks. At Techne Automation Solutions, we provide comprehensive industrial automation and building management solutions that improve efficiency, reliability, and safety. Our expert team keeps your systems modernised, integrated, and optimised — preventing operational disruptions and enhancing overall performance.",
+    "cta": "Contact Us",
+    "image": "hero-automation.png"
+  },
+  "intro": {
+    "title": "Our Expert Team is Here to Support Your Facility's Automation Needs",
+    "lead": "We specialise in delivering tailored solutions across multiple industries, including:",
+    "bullets": [
+      "Industrial Automation & Control Systems",
+      "Building Management Systems (BMS)",
+      "System Integration & IoT Solutions",
+      "AI-driven Predictive Maintenance",
+      "PLC & SCADA Programming",
+      "Real-Time Operational Analytics"
+    ],
+    "paragraphs": [
+      "No matter your sector — cosmetics, food & beverage, pharmaceuticals, infrastructure, or commercial facilities — we provide the support you need to achieve optimised, scalable, and intelligent operations.",
+      "We've successfully empowered numerous businesses, from emerging factories to large-scale infrastructure projects, to achieve their automation and operational goals.",
+      "Reach out today and take the first step toward operational excellence."
+    ],
+    "cta": "Contact Us"
+  },
+  "industries": {
+    "title": "Industries",
+    "subtitle": "Tailored automation and control solutions across the sectors we serve.",
+    "items": [
+      {
+        "name": "Food & Beverages",
+        "image": "ind-food.png",
+        "body": "Tailored automation and control solutions for the food and beverage industry to optimize production, ensure regulatory compliance, and enhance efficiency — with diverse machinery integration, real-time monitoring, and predictive maintenance."
+      },
+      {
+        "name": "Breweries",
+        "image": "ind-breweries.png",
+        "body": "Advanced industrial automation for breweries, enabling seamless process optimization, precise control, and enhanced production scalability — from integrating brewing equipment to deploying energy-efficient systems."
+      },
+      {
+        "name": "Wineries",
+        "image": "ind-wineries.png",
+        "body": "Customized automation focused on efficient production processes, quality control, and data-driven insights. Our systems ensure seamless equipment integration to optimise winemaking operations."
+      },
+      {
+        "name": "Cosmetic",
+        "image": "ind-cosmetic.png",
+        "body": "Innovative automation and control systems ensuring precision, consistency, and scalability in production — including process optimization, real-time analytics, and intelligent machinery integration."
+      },
+      {
+        "name": "Pharmacy",
+        "image": "ind-pharmacy.png",
+        "body": "Advanced solutions for the pharmaceutical sector, prioritizing regulatory compliance, product integrity, and operational efficiency — from precise system integration to predictive maintenance."
+      },
+      {
+        "name": "Building Infrastructure",
+        "image": "ind-building.png",
+        "body": "Building Management Systems (BMS) to manage HVAC, lighting, power, and security. These energy-efficient, intelligent systems improve safety, comfort, and operational performance."
+      }
+    ]
+  },
+  "expertise": {
+    "title": "Our Expertise",
+    "items": [
+      {
+        "title": "Industrial Automation & Control Systems",
+        "image": "exp-industrial.jpg",
+        "bullets": [
+          "Comprehensive electrical design",
+          "Advanced PLC & HMI programming (Siemens, Rockwell, Schneider)",
+          "SCADA system configuration",
+          "Process optimisation and commissioning"
+        ]
+      },
+      {
+        "title": "Building Management Systems (BMS)",
+        "image": "exp-bms.jpg",
+        "bullets": [
+          "Integrated HVAC, lighting, ventilation, power, and alarm systems",
+          "Energy-efficient algorithm deployment",
+          "Real-time monitoring and analytics",
+          "On-site troubleshooting and proactive maintenance"
+        ]
+      },
+      {
+        "title": "System Integration & IoT Solutions",
+        "image": "exp-integration.jpg",
+        "bullets": [
+          "Machine integration into unified dashboards",
+          "Predictive maintenance powered by AI",
+          "IoT integration with cloud platforms (AWS, Azure, Google Cloud)",
+          "Customised software development"
+        ]
+      }
+    ]
+  },
+  "services": {
+    "title": "Our Services",
+    "cta": "Contact Us",
+    "items": [
+      {
+        "title": "Engineering & Technical Advising",
+        "image": "svc-engineering.png",
+        "lead": "We help clients certify, optimise, and troubleshoot factory systems across mechanical, process, electrical, and automation domains:",
+        "bullets": [
+          "Auditing and certifying third-party equipment providers for compliance and quality",
+          "Assessing current installations and recommending modifications or new equipment",
+          "Technical support across all core factory systems and field devices",
+          "Troubleshooting equipment malfunctions and analysing installation issues",
+          "Advising on operational efficiency and operator workflows"
+        ]
+      },
+      {
+        "title": "Equipment & Supplier Advisory",
+        "image": "svc-equipment.png",
+        "lead": "We guide clients in selecting and sourcing:",
+        "bullets": [
+          "Equipment manufacturers for systems such as CIP, tanks, PIGs, conveyors, HVAC, lighting, fire and CCTV systems",
+          "Specialised machinery across mechanical, process, electrical, and automation fields",
+          "Vendors that match your technical requirements and long-term goals"
+        ]
+      },
+      {
+        "title": "Systems Integration & Smart Factory Solutions",
+        "image": "svc-smartfactory.png",
+        "lead": "We bring all your factory equipment together into a single, intelligent ecosystem:",
+        "bullets": [
+          "Integration of diverse machinery into one control system",
+          "Predictive maintenance and fault detection",
+          "Performance tracking (uptime, idle time, errors)",
+          "Data-driven insights for operational improvement"
+        ]
+      },
+      {
+        "title": "Full Project Management",
+        "image": "svc-projectmgmt.png",
+        "lead": "We take your project from idea to execution:",
+        "bullets": [
+          "Cross-disciplinary coordination across engineering teams and suppliers",
+          "Timeline, budget, and scope management",
+          "Execution oversight from initial concept to commissioning"
+        ]
+      },
+      {
+        "title": "Automation & Control Systems",
+        "image": "svc-control.png",
+        "lead": "From hardware to software, we cover every step of the automation journey:",
+        "bullets": [
+          "Requirements analysis, system design, and specification writing",
+          "PLC, SCADA/HMI development and testing",
+          "FAT/SAT coordination, commissioning, and validation",
+          "Operator training, documentation, and remote support"
+        ]
+      }
+    ]
+  },
+  "why": {
+    "title": "Why Choose Techne Automation Solutions?",
+    "lead": "Experience, dedication, and innovation behind every solution we deliver.",
+    "items": [
+      {
+        "title": "Industry Expertise",
+        "body": "Our extensive experience covers multiple sectors including cosmetics, food & beverage, pharmaceuticals, and infrastructure. We leverage this knowledge to provide solutions tailored to your industry."
+      },
+      {
+        "title": "Long-Term Support",
+        "body": "We don't just deliver a solution — we commit to ongoing support, ensuring your systems consistently operate at peak efficiency long after project completion."
+      },
+      {
+        "title": "Innovative Methods",
+        "body": "Our approach is driven by innovation, allowing us to continually enhance operational performance. We develop cutting-edge methodologies that directly address your unique operational challenges."
+      }
+    ]
+  },
+  "who": {
+    "title": "Who We Are",
+    "image": "about-us.jpg",
+    "paragraphs": [
+      "Techne Automation Solutions was founded by Roger Muntadas Pedrosa, a dedicated control systems engineer with over a decade of experience in automation and industrial systems integration. Driven by integrity, leadership, and a passion for automation, Roger created Techne Automation Solutions to deliver reliable, customised automation solutions.",
+      "Our work spans various industries, including cosmetics manufacturing, food & beverage, pharmaceutical production, and critical infrastructure projects like tunnels and road systems."
+    ]
+  },
+  "techne": {
+    "title": "What does \"Techne\" mean?",
+    "paragraphs": [
+      "Techne (τέχνη) is an ancient Greek word meaning \"craft,\" \"art,\" or \"skill.\" More than just technical know-how, it reflects the ability to create with purpose, precision, and excellence.",
+      "We chose the name Techne because it perfectly represents how we work — combining deep engineering expertise with thoughtful design to build systems that work better, smarter, and more sustainably. It's our way of turning technical service into a true art."
+    ]
+  },
+  "values": {
+    "title": "Our Core Values",
+    "items": [
+      {
+        "title": "Integrity",
+        "image": "val-integrity.png",
+        "body": "We uphold the highest standards of honesty and ethical practices. Integrity guides every decision we make and every action we undertake."
+      },
+      {
+        "title": "Quality",
+        "image": "val-quality.png",
+        "body": "Our commitment to quality ensures excellence in every project. We strive to exceed client expectations through meticulous attention to detail."
+      },
+      {
+        "title": "Innovation",
+        "image": "val-innovation.png",
+        "body": "Innovation drives our approach, enabling us to deliver advanced solutions that keep our clients ahead of industry trends."
+      },
+      {
+        "title": "Commitment",
+        "image": "val-commitment.png",
+        "body": "Our dedication to our clients' success is unwavering. We go above and beyond to ensure that our solutions achieve lasting results."
+      },
+      {
+        "title": "Customised Service",
+        "image": "val-service.png",
+        "body": "We recognise that every client's needs are unique. Our solutions are tailor-made to align perfectly with your specific operational requirements."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact Us Today!",
+    "body": "Our automation and systems integration experts are ready to transform your operations. With Techne Automation Solutions, you gain a reliable, innovative team committed to your long-term success. We offer a no-obligation initial consultation to understand your unique requirements and goals.",
+    "outro": "We look forward to helping you achieve smarter, safer, and more efficient operations.",
+    "emailLabel": "Email",
+    "email": "rmuntadas@techneautomation.com",
+    "locationLabel": "Location",
+    "location": "Sydney, New South Wales, Australia",
+    "linkedinLabel": "LinkedIn",
+    "linkedin": "https://www.linkedin.com/in/rogermuntadapedrosa/",
+    "cta": "Email Us"
+  },
+  "footer": {
+    "founderName": "Roger Muntadas Pedrosa",
+    "founderBio": "I'm a control systems engineer with a passion for bringing smart automation solutions into real-world industrial environments. I've launched C.S.E Professional Services to support customers in unlocking the full potential of their operations — through systems integration, automation, and data-driven insights.",
+    "officeTitle": "Office",
+    "socialTitle": "Social",
+    "rights": "© 2022 Techne Automation. All material presented here is for informational purposes only."
+  }
+}

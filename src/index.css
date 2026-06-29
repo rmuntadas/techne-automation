@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+@theme {
+  /* Brand palette derived from the original Techne Automation site */
+  --color-brand: #29a5ed;
+  --color-brand-dark: #2f9db8;
+  --color-cyan: #32bcdd;
+  --color-ink: #19181d;
+  --color-slate: #4d4d4d;
+  --color-mist: #fbf9fa;
+  --color-stone: #e7e3e0;
+
+  --font-sans: 'Open Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* offset anchor scrolling for the sticky header */
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-mist font-sans text-slate antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-ink;
+    text-wrap: balance;
+  }
+}
+
+@utility container-x {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+}
